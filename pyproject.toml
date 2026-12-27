@@ -7,7 +7,10 @@ authors = [
     { name = "Rick Dennison", email = "rdennison12@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.169.0",
+    "sqlmodel>=0.0.53",
+]
 
 [project.scripts]
 timecard-v1-0 = "timecard_v1_0:main"

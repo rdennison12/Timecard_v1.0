@@ -1,0 +1,26 @@
+{
+  "name": "timecard_v1.0",
+  "version": "1.0.0",
+  "description": "* Initial commit",
+  "homepage": "https://github.com/rdennison12/Timecard_v1.0#readme",
+  "bugs": {
+    "url": "https://github.com/rdennison12/Timecard_v1.0/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rdennison12/Timecard_v1.0.git"
+  },
+  "license": "ISC",
+  "author": "Rick Dennison",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"uv run uvicorn timecard_v1_0.main:app --reload --port 8000\" \"npm --prefix client run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
